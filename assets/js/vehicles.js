@@ -56,7 +56,7 @@
     { year:2025, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"109,284", trans:"Gasolina · Automática", price:"27,410", priceNote:"Monto a financiar desde", vin:"JTMLWRFV2SD279403", photo:"assets/carros/toyota-rav4-2025-279403.jpg" },
     { year:2021, make:"Toyota", model:"Camry XSE", type:"sedan", miles:"96,844", trans:"Gasolina · Automática", price:"20,425", priceNote:"Monto a financiar desde", vin:"4T1K61AK6MU544512", photo:"assets/carros/toyota-camry-2021-544512.jpg" },
     { year:2023, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"117,377", trans:"Gasolina · Automática", price:"23,340", priceNote:"Monto a financiar desde", vin:"2T3P1RFV5PW347011", photo:null },
-    { year:2024, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"98,796", trans:"Gasolina · Automática", price:"23,675", priceNote:"Monto a financiar desde", vin:"2T3F1RFV4RC442255", photo:null },
+    { year:2024, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"98,796", trans:"Gasolina · Automática", price:"21,000", priceNote:"Monto a financiar desde", vin:"2T3F1RFV4RC442255", photo:null },
     { year:2023, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"109,472", trans:"Gasolina · Automática", price:"24,595", priceNote:"Monto a financiar desde", vin:"4T3RWRFV6PU103300", photo:null },
     { year:2019, make:"Ford", model:"F-150 Platinum", type:"pickup", miles:"113,797", trans:"Gasolina · Automática", price:"27,470", priceNote:"Monto a financiar desde", vin:"1FTEW1E45KFA92485", photo:"assets/carros/ford-f-150-2019-a92485.jpg" },
     { year:2020, make:"Chevrolet", model:"Suburban Premier", type:"suv", miles:"98,041", trans:"Gasolina · Automática", price:"28,585", priceNote:"Monto a financiar desde", vin:"1GNSKJKJ0LR122265", photo:"assets/carros/chevrolet-suburban-2020-122265.jpg" },
@@ -99,4 +99,7 @@
     { year:2024, make:"Honda", model:"CR-V EX-L", type:"suv", miles:"60,342", trans:"Gasolina · Automática", price:"28,650", priceNote:"Monto a financiar desde", vin:"2HKRS4H74RH471885", photo:null },
     { year:2021, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"125,719", trans:"Gasolina · Automática", price:"21,850", priceNote:"Monto a financiar desde", vin:"2T3W1RFV8MC087776", photo:"assets/carros/toyota-rav4-2021-087776.jpg" },
     { year:2021, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"140,872", trans:"Gasolina · Automática", price:"21,085", priceNote:"Monto a financiar desde", vin:"5TDGZRAH8MS039774", photo:"assets/carros/toyota-highlander-2021-039774.jpg" },
+    { year:2022, make:"RAM", model:"1500 Big Horn", type:"pickup", miles:"113,261", trans:"Gasolina · Automática", price:"22,000", priceNote:"Monto a financiar desde", vin:"1C6SRFFT3NN128012", photo:null },
+    { year:2022, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"103,961", trans:"Gasolina · Automática", price:"21,755", priceNote:"Monto a financiar desde", vin:"5TDGZRAH0NS126781", photo:"assets/carros/toyota-highlander-2022-126781.jpg" },
+    { year:2021, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"113,207", trans:"Gasolina · Automática", price:"22,775", priceNote:"Monto a financiar desde", vin:"5TFAZ5CN3MX102095", photo:"assets/carros/toyota-tacoma-2021-102095.jpg" },
   ];
