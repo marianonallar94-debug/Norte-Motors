@@ -102,4 +102,7 @@
     { year:2022, make:"RAM", model:"1500 Big Horn", type:"pickup", miles:"113,261", trans:"Gasolina · Automática", price:"22,000", priceNote:"Monto a financiar desde", vin:"1C6SRFFT3NN128012", photo:null },
     { year:2022, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"103,961", trans:"Gasolina · Automática", price:"21,755", priceNote:"Monto a financiar desde", vin:"5TDGZRAH0NS126781", photo:"assets/carros/toyota-highlander-2022-126781.jpg" },
     { year:2021, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"113,207", trans:"Gasolina · Automática", price:"22,775", priceNote:"Monto a financiar desde", vin:"5TFAZ5CN3MX102095", photo:"assets/carros/toyota-tacoma-2021-102095.jpg" },
+    { year:2020, make:"Hyundai", model:"Tucson SEL", type:"suv", miles:"45,000", trans:"Gasolina · Automática", price:"13,000", priceNote:"Monto a financiar desde", vin:"KM8J33ALXLU188475", photo:null },
+    { year:2022, make:"Hyundai", model:"Tucson SEL Convenience Pkg", type:"suv", miles:"29,326", trans:"Gasolina · Automática", price:"14,885", priceNote:"Monto a financiar desde", vin:"5NMJF3AE6NH062962", photo:"assets/carros/hyundai-tucson-2022-062962.jpg" },
+    { year:2022, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"95,265", trans:"Gasolina · Automática", price:"19,375", priceNote:"Monto a financiar desde", vin:"KM8R54HE3NU393021", photo:"assets/carros/hyundai-palisade-2022-393021.jpg" },
   ];
