@@ -25,7 +25,6 @@
     { year:2018, make:"Ford", model:"F-150 Platinum", type:"pickup", miles:"95,208", trans:"Gasolina · Automática", price:"29,000", priceNote:"Monto a financiar desde", vin:"1FTEW1EG0JFC37327", photo:"assets/carros/ford-f-150-2018-1.jpg" },
     { year:2022, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"109,330", trans:"Gasolina · Automática", price:"28,170", priceNote:"Monto a financiar desde", vin:"3TMCZ5AN2NM486292", photo:"assets/carros/toyota-tacoma-2022-1.jpg" },
     { year:2025, make:"Toyota", model:"Corolla SE", type:"sedan", miles:"87,482", trans:"Gasolina · Automática", price:"19,495", priceNote:"Monto a financiar desde", vin:"5YFS4MCE1SP218081", photo:"assets/carros/toyota-corolla-2025-1.jpg" },
-    { year:2021, make:"Toyota", model:"Sienna Platinum", type:"minivan", miles:"118,346", trans:"Gasolina · Automática", price:"36,170", priceNote:"Monto a financiar desde", vin:"5TDESKFC7MS022769", photo:"assets/carros/toyota-sienna-2021-2.jpg" },
     { year:2022, make:"Toyota", model:"RAV4 XLE Premium", type:"suv", miles:"104,799", trans:"Gasolina · Automática", price:"24,065", priceNote:"Monto a financiar desde", vin:"2T3C1RFV7NW192957", photo:"assets/carros/toyota-rav4-2022-2.jpg" },
     { year:2019, make:"Honda", model:"CR-V Touring", type:"suv", miles:"122,673", trans:"Gasolina · Automática", price:"23,969", priceNote:"Monto a financiar desde", vin:"7FARW1H98KE012243", photo:"assets/carros/honda-cr-v-2019-1.jpg" },
     { year:2023, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"110,759", trans:"Gasolina · Automática", price:"21,235", priceNote:"Monto a financiar desde", vin:"JTMH1RFV9PD103203", photo:"assets/carros/toyota-rav4-2023-2.jpg" },
@@ -105,4 +104,5 @@
     { year:2020, make:"Hyundai", model:"Tucson SEL", type:"suv", miles:"45,000", trans:"Gasolina · Automática", price:"13,000", priceNote:"Monto a financiar desde", vin:"KM8J33ALXLU188475", photo:null },
     { year:2022, make:"Hyundai", model:"Tucson SEL Convenience Pkg", type:"suv", miles:"29,326", trans:"Gasolina · Automática", price:"14,885", priceNote:"Monto a financiar desde", vin:"5NMJF3AE6NH062962", photo:"assets/carros/hyundai-tucson-2022-062962.jpg" },
     { year:2022, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"95,265", trans:"Gasolina · Automática", price:"19,375", priceNote:"Monto a financiar desde", vin:"KM8R54HE3NU393021", photo:"assets/carros/hyundai-palisade-2022-393021.jpg" },
+    { year:2016, make:"Toyota", model:"RAV4 LE (X Grade)", type:"suv", miles:"125,019", trans:"Gasolina · Automática", price:"11,435", priceNote:"Monto a financiar desde", vin:"2T3BFREV1GW419609", photo:"assets/carros/toyota-rav4-2016-419609.jpg" },
   ];
