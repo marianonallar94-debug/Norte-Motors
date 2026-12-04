@@ -1,6 +1,5 @@
   const vehicles = [
     { year:2023, make:"Chevrolet", model:"Silverado CUSTOM", type:"pickup", miles:"91,654", trans:"Gasolina · Automática", price:"27,420", priceNote:"Monto a financiar desde", vin:"1GCPDBEK2PZ222487", photo:"assets/carros/chevrolet-silverado-2023-1.jpg" },
-    { year:2024, make:"Toyota", model:"Corolla Cross LE", type:"suv", miles:"70,086", trans:"Gasolina · Automática", price:"20,000", priceNote:"Monto a financiar desde", vin:"7MUBAAAG6RV089435", photo:"assets/carros/toyota-corolla-2024-1.jpg" },
     { year:2023, make:"Toyota", model:"Highlander LE", type:"suv", miles:"107,026", trans:"Gasolina · Automática", price:"25,655", priceNote:"Monto a financiar desde", vin:"5TDKDRAH7PS015334", photo:"assets/carros/toyota-highlander-2023-1.jpg" },
     { year:2024, make:"Honda", model:"Accord Touring Hybrid", type:"sedan", miles:"129,938", trans:"Gasolina · Automática", price:"22,590", priceNote:"Monto a financiar desde", vin:"1HGCY2F84RA072908", photo:"assets/carros/honda-accord-2024-1.jpg" },
     { year:2023, make:"Toyota", model:"Camry LE", type:"sedan", miles:"95,027", trans:"Gasolina · Automática", price:"17,960", priceNote:"Monto a financiar desde", vin:"4T1C31AK3PU053526", photo:"assets/carros/toyota-camry-2023-1.jpg" },
