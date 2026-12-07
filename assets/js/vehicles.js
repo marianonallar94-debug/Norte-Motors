@@ -32,7 +32,6 @@
     { year:2019, make:"Chevrolet", model:"Silverado RST", type:"pickup", miles:"119,720", trans:"Gasolina · Automática", price:"22,975", priceNote:"Monto a financiar desde", vin:"3GCPWDED9KG169383", photo:null },
     { year:2021, make:"Chevrolet", model:"Silverado RST", type:"pickup", miles:"108,742", trans:"Diesel · Automática", price:"22,850", priceNote:"Monto a financiar desde", vin:"3GCUYEET0MG306014", photo:"assets/carros/chevrolet-silverado-2021-306014.jpg" },
     { year:2018, make:"Chevrolet", model:"Suburban LT", type:"suv", miles:"127,252", trans:"Gasolina · Automática", price:"19,590", priceNote:"Monto a financiar desde", vin:"1GNSKHKC0JR117610", photo:null },
-    { year:2023, make:"Nissan", model:"Rogue SL", type:"suv", miles:"68,979", trans:"Gasolina · Automática", price:"20,040", priceNote:"Monto a financiar desde", vin:"JN8BT3CB4PW483230", photo:"assets/carros/nissan-rogue-2023-483230.jpg" },
     { year:2012, make:"Nissan", model:"Altima Base", type:"sedan", miles:"217,440", trans:"Gasolina · Automática", price:"500", priceNote:"Monto a financiar desde", vin:"1N4AL2AP8CN535125", photo:null },
     { year:2023, make:"Nissan", model:"Rogue SL", type:"suv", miles:"41,514", trans:"Gasolina · Automática", price:"22,015", priceNote:"Monto a financiar desde", vin:"5N1BT3CB6PC828136", photo:null },
     { year:2019, make:"Ford", model:"F-150 LARIAT", type:"pickup", miles:"155,131", trans:"Diesel · Automática", price:"19,025", priceNote:"Monto a financiar desde", vin:"1FTFW1E17KFA41290", photo:null },
@@ -104,4 +103,5 @@
     { year:2022, make:"Hyundai", model:"Tucson SEL Convenience Pkg", type:"suv", miles:"29,326", trans:"Gasolina · Automática", price:"14,885", priceNote:"Monto a financiar desde", vin:"5NMJF3AE6NH062962", photo:"assets/carros/hyundai-tucson-2022-062962.jpg" },
     { year:2022, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"95,265", trans:"Gasolina · Automática", price:"19,375", priceNote:"Monto a financiar desde", vin:"KM8R54HE3NU393021", photo:"assets/carros/hyundai-palisade-2022-393021.jpg" },
     { year:2016, make:"Toyota", model:"RAV4 LE (X Grade)", type:"suv", miles:"125,019", trans:"Gasolina · Automática", price:"11,435", priceNote:"Monto a financiar desde", vin:"2T3BFREV1GW419609", photo:"assets/carros/toyota-rav4-2016-419609.jpg" },
+    { year:2024, make:"Toyota", model:"Corolla SE", type:"sedan", miles:"67,129", trans:"Gasolina · Automática", price:"18,195", priceNote:"Monto a financiar desde", vin:"5YFS4MCE3RP173235", photo:"assets/carros/toyota-corolla-2024-173235.jpg" },
   ];
