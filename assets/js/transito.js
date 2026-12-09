@@ -1,9 +1,11 @@
   // Autos comprados que todavía no llegaron (DealerNode: In Transit).
   // Lo genera tools/actualizar_transito.py — no editar a mano.
   const transito = [
-    { year:2016, make:"Toyota", model:"RAV4 Limited (G Grade)", type:"suv", miles:"105,395", trans:"Gasolina · Automática", price:"12,995", priceNote:"Monto a financiar desde", eta:"2026-12-04", vin:"2T3YFREV1GW276929", photo:null },
-    { year:2021, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"95,087", trans:"Gasolina · Automática", price:"21,800", priceNote:"Monto a financiar desde", eta:"2026-12-07", vin:"5TDGZRAH4MS526065", photo:null },
-    { year:2024, make:"Toyota", model:"Sienna LE", type:"minivan", miles:"92,072", trans:"Gasolina · Automática", price:"26,915", priceNote:"Monto a financiar desde", eta:"2026-12-07", vin:"5TDKRKEC3RS213189", photo:null },
-    { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"69,433", trans:"Gasolina · Automática", price:"26,970", priceNote:"Monto a financiar desde", eta:"2026-12-07", vin:"5TDKDRAH6PS047675", photo:null },
-    { year:2018, make:"Ford", model:"F-150 Super Crew - Raptor", type:"pickup", miles:"89,575", trans:"Gasolina · Automática", price:"33,360", priceNote:"Monto a financiar desde", eta:"2026-11-05", vin:"1FTFW1RG9JFA89189", photo:null },
+    { year:2023, make:"Chevrolet", model:"Tahoe LT", type:"suv", miles:"111,459", trans:"Gasolina · Automática", price:"27,755", priceNote:"Monto a financiar desde", eta:"2026-12-11", vin:"1GNSCNKD6PR453713", photo:null },
+    { year:2017, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"125,974", trans:"Gasolina · Automática", price:"11,535", priceNote:"Monto a financiar desde", eta:"2026-12-11", vin:"JTMWFREV0HJ116502", photo:null },
+    { year:2020, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"113,603", trans:"Gasolina · Automática", price:"21,955", priceNote:"Monto a financiar desde", eta:"2026-12-14", vin:"5TFAZ5CN9LX091229", photo:null },
+    { year:2022, make:"Chevrolet", model:"Tahoe Z71", type:"suv", miles:"120,387", trans:"Gasolina · Automática", price:"30,660", priceNote:"Monto a financiar desde", eta:"2026-12-14", vin:"1GNSKPKDXNR157685", photo:null },
+    { year:2022, make:"Hyundai", model:"Santa Fe Limited", type:"suv", miles:"79,895", trans:"Gasolina · Automática", price:"18,865", priceNote:"Monto a financiar desde", eta:"2026-12-14", vin:"5NMS4DAL8NH463542", photo:null },
+    { year:2022, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"106,576", trans:"Gasolina · Automática", price:"21,745", priceNote:"Monto a financiar desde", eta:"2026-12-14", vin:"4T3RWRFV3NU071788", photo:null },
+    { year:2025, make:"Toyota", model:"Tacoma TRD Sport", type:"pickup", miles:"52,439", trans:"Gasolina · Automática", price:"32,025", priceNote:"Monto a financiar desde", eta:"2026-12-11", vin:"3TMLB5FN9SM029116", photo:null },
   ];
