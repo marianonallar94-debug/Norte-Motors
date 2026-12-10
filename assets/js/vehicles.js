@@ -53,7 +53,6 @@
     { year:2025, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"109,284", trans:"Gasolina · Automática", price:"27,410", priceNote:"Monto a financiar desde", vin:"JTMLWRFV2SD279403", photo:"assets/carros/toyota-rav4-2025-279403.jpg" },
     { year:2021, make:"Toyota", model:"Camry XSE", type:"sedan", miles:"96,844", trans:"Gasolina · Automática", price:"20,425", priceNote:"Monto a financiar desde", vin:"4T1K61AK6MU544512", photo:"assets/carros/toyota-camry-2021-544512.jpg" },
     { year:2023, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"117,377", trans:"Gasolina · Automática", price:"23,340", priceNote:"Monto a financiar desde", vin:"2T3P1RFV5PW347011", photo:null },
-    { year:2024, make:"Toyota", model:"RAV4 LE", type:"suv", miles:"98,796", trans:"Gasolina · Automática", price:"21,000", priceNote:"Monto a financiar desde", vin:"2T3F1RFV4RC442255", photo:null },
     { year:2023, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"109,472", trans:"Gasolina · Automática", price:"24,595", priceNote:"Monto a financiar desde", vin:"4T3RWRFV6PU103300", photo:null },
     { year:2019, make:"Ford", model:"F-150 Platinum", type:"pickup", miles:"113,797", trans:"Gasolina · Automática", price:"27,470", priceNote:"Monto a financiar desde", vin:"1FTEW1E45KFA92485", photo:"assets/carros/ford-f-150-2019-a92485.jpg" },
     { year:2020, make:"Chevrolet", model:"Suburban Premier", type:"suv", miles:"98,041", trans:"Gasolina · Automática", price:"28,585", priceNote:"Monto a financiar desde", vin:"1GNSKJKJ0LR122265", photo:"assets/carros/chevrolet-suburban-2020-122265.jpg" },
@@ -102,4 +101,5 @@
     { year:2024, make:"Toyota", model:"Sienna LE", type:"minivan", miles:"92,072", trans:"Gasolina · Automática", price:"26,915", priceNote:"Monto a financiar desde", vin:"5TDKRKEC3RS213189", photo:"assets/carros/toyota-sienna-2024-213189.jpg" },
     { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"69,433", trans:"Gasolina · Automática", price:"26,970", priceNote:"Monto a financiar desde", vin:"5TDKDRAH6PS047675", photo:"assets/carros/toyota-highlander-2023-047675.jpg" },
     { year:2016, make:"Toyota", model:"RAV4 Limited (G Grade)", type:"suv", miles:"105,395", trans:"Gasolina · Automática", price:"12,995", priceNote:"Monto a financiar desde", vin:"2T3YFREV1GW276929", photo:"assets/carros/toyota-rav4-2016-276929.jpg" },
+    { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"83,017", trans:"Gasolina · Automática", price:"27,030", priceNote:"Monto a financiar desde", vin:"5TDKDRBH5PS038058", photo:null },
   ];
