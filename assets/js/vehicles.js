@@ -64,7 +64,6 @@
     { year:2018, make:"Toyota", model:"Camry XSE", type:"sedan", miles:"10,196", trans:"Gasolina · Automática", price:"19,000", priceNote:"Monto a financiar desde", vin:"4T1B61HK1JU054478", photo:null },
     { year:2018, make:"Toyota", model:"Tacoma Limited", type:"pickup", miles:"117,911", trans:"Gasolina · Automática", price:"22,510", priceNote:"Monto a financiar desde", vin:"5TFEZ5CN3JX055020", photo:"assets/carros/toyota-tacoma-2018-055020.jpg" },
     { year:2024, make:"Toyota", model:"Corolla L", type:"sedan", miles:"54,945", trans:"Gasolina · Automática", price:"17,025", priceNote:"Monto a financiar desde", vin:"5YFB4MDE3RP181978", photo:"assets/carros/toyota-corolla-2024-181978.jpg" },
-    { year:2025, make:"Toyota", model:"Corolla LE", type:"sedan", miles:"37,806", trans:"Gasolina · Automática", price:"19,645", priceNote:"Monto a financiar desde", vin:"JTDBCMFEXS3109321", photo:"assets/carros/toyota-corolla-2025-109321.jpg" },
     { year:2023, make:"Ford", model:"F-150 Supercrew", type:"pickup", miles:"111,105", trans:"Gasolina · Automática", price:"30,525", priceNote:"Monto a financiar desde", vin:"1FTFW1E81PKE04372", photo:"assets/carros/ford-f-150-2023-e04372.jpg" },
     { year:2020, make:"Hyundai", model:"Tucson Value", type:"suv", miles:"95,904", trans:"Gasolina · Automática", price:"11,000", priceNote:"Monto a financiar desde", vin:"KM8J33AL1LU263371", photo:null },
     { year:2023, make:"Toyota", model:"Corolla LE", type:"sedan", miles:"84,894", trans:"Gasolina · Automática", price:"16,925", priceNote:"Monto a financiar desde", vin:"JTDB4MEE3P3008773", photo:null },
@@ -72,7 +71,6 @@
     { year:2021, make:"Toyota", model:"Camry XLE", type:"sedan", miles:"109,830", trans:"Gasolina · Automática", price:"18,190", priceNote:"Monto a financiar desde", vin:"4T1F11AK6MU608421", photo:"assets/carros/toyota-camry-2021-608421.jpg" },
     { year:2017, make:"Hyundai", model:"Tucson SE (Popular Equipment Pkg.)", type:"suv", miles:"105,324", trans:"Gasolina · Automática", price:"9,865", priceNote:"Monto a financiar desde", vin:"KM8J33A27HU533539", photo:"assets/carros/hyundai-tucson-2017-533539.jpg" },
     { year:2020, make:"Honda", model:"CR-V Touring", type:"suv", miles:"123,705", trans:"Gasolina · Automática", price:"21,295", priceNote:"Monto a financiar desde", vin:"7FART6H93LE020211", photo:"assets/carros/honda-cr-v-2020-020211.jpg" },
-    { year:2021, make:"Toyota", model:"C-HR LE", type:"suv", miles:"108,425", trans:"Gasolina · Automática", price:"15,000", priceNote:"Monto a financiar desde", vin:"NMTKHMBX0MR123950", photo:null },
     { year:2022, make:"Chevrolet", model:"Traverse LS", type:"suv", miles:"45,616", trans:"Gasolina · Automática", price:"19,675", priceNote:"Monto a financiar desde", vin:"1GNERFKW6NJ193795", photo:null },
     { year:2018, make:"RAM", model:"1500 Laramie", type:"pickup", miles:"93,661", trans:"Diesel · Automática", price:"21,464", priceNote:"Monto a financiar desde", vin:"1C6RR6NM4JS256411", photo:null },
     { year:2024, make:"Ford", model:"F-150 Supercrew", type:"pickup", miles:"103,727", trans:"Gasolina · Automática", price:"30,055", priceNote:"Monto a financiar desde", vin:"1FTFW2L54RKE10653", photo:"assets/carros/ford-f-150-2024-e10653.jpg" },
@@ -102,4 +100,6 @@
     { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"69,433", trans:"Gasolina · Automática", price:"26,970", priceNote:"Monto a financiar desde", vin:"5TDKDRAH6PS047675", photo:"assets/carros/toyota-highlander-2023-047675.jpg" },
     { year:2016, make:"Toyota", model:"RAV4 Limited (G Grade)", type:"suv", miles:"105,395", trans:"Gasolina · Automática", price:"12,995", priceNote:"Monto a financiar desde", vin:"2T3YFREV1GW276929", photo:"assets/carros/toyota-rav4-2016-276929.jpg" },
     { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"83,017", trans:"Gasolina · Automática", price:"27,030", priceNote:"Monto a financiar desde", vin:"5TDKDRBH5PS038058", photo:null },
+    { year:2021, make:"Toyota", model:"Highlander Limited", type:"suv", miles:"110,029", trans:"Gasolina · Automática", price:"23,050", priceNote:"Monto a financiar desde", vin:"5TDYZRAH4MS522666", photo:"assets/carros/toyota-highlander-2021-522666.jpg" },
+    { year:2025, make:"Toyota", model:"Tacoma TRD Sport", type:"pickup", miles:"52,439", trans:"Gasolina · Automática", price:"32,025", priceNote:"Monto a financiar desde", vin:"3TMLB5FN9SM029116", photo:"assets/carros/toyota-tacoma-2025-029116.jpg" },
   ];
