@@ -75,7 +75,6 @@
     { year:2018, make:"RAM", model:"1500 Laramie", type:"pickup", miles:"93,661", trans:"Diesel · Automática", price:"21,464", priceNote:"Monto a financiar desde", vin:"1C6RR6NM4JS256411", photo:null },
     { year:2024, make:"Ford", model:"F-150 Supercrew", type:"pickup", miles:"103,727", trans:"Gasolina · Automática", price:"30,055", priceNote:"Monto a financiar desde", vin:"1FTFW2L54RKE10653", photo:"assets/carros/ford-f-150-2024-e10653.jpg" },
     { year:2019, make:"Hyundai", model:"Tucson Value", type:"suv", miles:"102,170", trans:"Gasolina · Automática", price:"12,165", priceNote:"Monto a financiar desde", vin:"KM8J33ALXKU929187", photo:"assets/carros/hyundai-tucson-2019-929187.jpg" },
-    { year:2017, make:"Hyundai", model:"Tucson SE Popular", type:"suv", miles:"75,429", trans:"Gasolina · Automática", price:"11,090", priceNote:"Monto a financiar desde", vin:"KM8J3CA26HU327449", photo:"assets/carros/hyundai-tucson-2017-327449.jpg" },
     { year:2024, make:"Toyota", model:"Highlander LE", type:"suv", miles:"126,817", trans:"Gasolina · Automática", price:"25,700", priceNote:"Monto a financiar desde", vin:"5TDKDRAHXRS528905", photo:null },
     { year:2022, make:"RAM", model:"1500 Laramie", type:"pickup", miles:"59,620", trans:"Diesel · Automática", price:"28,385", priceNote:"Monto a financiar desde", vin:"1C6RREJMXNN364598", photo:null },
     { year:2022, make:"RAM", model:"1500 Rebel", type:"pickup", miles:"91,380", trans:"Gasolina · Automática", price:"28,890", priceNote:"Monto a financiar desde", vin:"1C6SRFLT4NN444006", photo:null },
