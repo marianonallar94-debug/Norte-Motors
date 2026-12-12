@@ -84,7 +84,6 @@
     { year:2023, make:"Ford", model:"F-150 Supercrew", type:"pickup", miles:"118,687", trans:"Gasolina · Automática", price:"28,910", priceNote:"Monto a financiar desde", vin:"1FTFW1E82PFA32341", photo:null },
     { year:2021, make:"RAM", model:"1500 Laramie", type:"pickup", miles:"114,148", trans:"Gasolina · Automática", price:"23,790", priceNote:"Monto a financiar desde", vin:"1C6SRFJT1MN637666", photo:null },
     { year:2024, make:"Honda", model:"CR-V EX-L", type:"suv", miles:"60,342", trans:"Gasolina · Automática", price:"28,650", priceNote:"Monto a financiar desde", vin:"2HKRS4H74RH471885", photo:null },
-    { year:2021, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"140,872", trans:"Gasolina · Automática", price:"21,685", priceNote:"Monto a financiar desde", vin:"5TDGZRAH8MS039774", photo:"assets/carros/toyota-highlander-2021-039774.jpg" },
     { year:2022, make:"RAM", model:"1500 Big Horn", type:"pickup", miles:"113,261", trans:"Gasolina · Automática", price:"22,000", priceNote:"Monto a financiar desde", vin:"1C6SRFFT3NN128012", photo:null },
     { year:2020, make:"Hyundai", model:"Tucson SEL", type:"suv", miles:"45,000", trans:"Gasolina · Automática", price:"13,000", priceNote:"Monto a financiar desde", vin:"KM8J33ALXLU188475", photo:null },
     { year:2022, make:"Hyundai", model:"Tucson SEL Convenience Pkg", type:"suv", miles:"29,326", trans:"Gasolina · Automática", price:"14,885", priceNote:"Monto a financiar desde", vin:"5NMJF3AE6NH062962", photo:"assets/carros/hyundai-tucson-2022-062962.jpg" },
