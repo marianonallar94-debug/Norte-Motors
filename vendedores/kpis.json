@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-12T23:24:12Z",
+ "actualizado": "2026-12-13T01:24:19Z",
  "campana": {
   "inicio": "2026-11-11",
   "fin": "2026-12-13",
-  "gastoTotal": 948.02,
-  "chatsTotal": 194,
-  "gastoHoy": 22.45,
-  "chatsHoy": 3
+  "gastoTotal": 951.38,
+  "chatsTotal": 195,
+  "gastoHoy": 25.78,
+  "chatsHoy": 4
  },
  "embudo": {
   "activos": 0,
