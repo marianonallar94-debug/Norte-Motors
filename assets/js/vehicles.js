@@ -100,4 +100,5 @@
     { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"83,017", trans:"Gasolina · Automática", price:"27,030", priceNote:"Monto a financiar desde", vin:"5TDKDRBH5PS038058", photo:null },
     { year:2021, make:"Toyota", model:"Highlander Limited", type:"suv", miles:"110,029", trans:"Gasolina · Automática", price:"23,050", priceNote:"Monto a financiar desde", vin:"5TDYZRAH4MS522666", photo:"assets/carros/toyota-highlander-2021-522666.jpg" },
     { year:2025, make:"Toyota", model:"Tacoma TRD Sport", type:"pickup", miles:"52,439", trans:"Gasolina · Automática", price:"32,025", priceNote:"Monto a financiar desde", vin:"3TMLB5FN9SM029116", photo:"assets/carros/toyota-tacoma-2025-029116.jpg" },
+    { year:2022, make:"Hyundai", model:"Santa Fe Limited", type:"suv", miles:"79,895", trans:"Gasolina · Automática", price:"18,865", priceNote:"Monto a financiar desde", vin:"5NMS4DAL8NH463542", photo:"assets/carros/hyundai-santa-fe-2022-463542.jpg" },
   ];
