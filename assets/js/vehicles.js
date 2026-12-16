@@ -93,4 +93,5 @@
     { year:2023, make:"Toyota", model:"Highlander", type:"suv", miles:"69,433", trans:"Gasolina · Automática", price:"26,970", priceNote:"Monto a financiar desde", vin:"5TDKDRAH6PS047675", photo:"assets/carros/toyota-highlander-2023-047675.jpg" },
     { year:2016, make:"Toyota", model:"RAV4 Limited (G Grade)", type:"suv", miles:"105,395", trans:"Gasolina · Automática", price:"12,995", priceNote:"Monto a financiar desde", vin:"2T3YFREV1GW276929", photo:"assets/carros/toyota-rav4-2016-276929.jpg" },
     { year:2022, make:"Honda", model:"Accord Sport", type:"sedan", miles:"90,825", trans:"Gasolina · Automática", price:"22,060", priceNote:"Monto a financiar desde", vin:"1HGCV1F32NA057292", photo:null },
+    { year:2022, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"106,576", trans:"Gasolina · Automática", price:"21,745", priceNote:"Monto a financiar desde", vin:"4T3RWRFV3NU071788", photo:"assets/carros/toyota-rav4-2022-071788.jpg" },
   ];
