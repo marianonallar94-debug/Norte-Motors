@@ -16,7 +16,7 @@ import os
 import sys
 
 INICIO = "2026-11-11"
-FIN = "2026-12-13"
+FIN = "2026-12-31"
 SALIDA = os.path.join(os.path.dirname(__file__), "..", "vendedores", "kpis.json")
 
 
