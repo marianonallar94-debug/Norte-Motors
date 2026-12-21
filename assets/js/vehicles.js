@@ -94,4 +94,5 @@
     { year:2024, make:"Toyota", model:"Tundra SR5", type:"pickup", miles:"78428", trans:"Gasolina · Automática", price:"30,000", priceNote:"Monto a financiar desde", vin:"5TFLA5DB1RX137293", photo:null },
     { year:2024, make:"Toyota", model:"Corolla", type:"sedan", miles:"40978", trans:"Gasolina · Automática", price:"16,090", priceNote:"Monto a financiar desde", vin:"5YFB4MDE1RP206067", photo:null },
     { year:2022, make:"Audi", model:"SQ5 Quattro Premium Plus", type:"suv", miles:"106522", trans:"Gasolina · Automática", price:"19,755", priceNote:"Monto a financiar desde", vin:"WA1B4AFY8N2116956", photo:null },
+    { year:2024, make:"Toyota", model:"Corolla", type:"sedan", miles:"54,945", trans:"Gasolina · Automática", price:"17,025", priceNote:"Monto a financiar desde", vin:"5YFB4MDE3RP181978", photo:null },
   ];
