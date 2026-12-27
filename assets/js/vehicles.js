@@ -80,7 +80,6 @@
     { year:2022, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"95,265", trans:"Gasolina · Automática", price:"19,375", priceNote:"Monto a financiar desde", vin:"KM8R54HE3NU393021", photo:"assets/carros/hyundai-palisade-2022-393021.jpg" },
     { year:2024, make:"Hyundai", model:"Tucson SEL", type:"suv", miles:"35,089", trans:"Gasolina · Automática", price:"19,470", priceNote:"Monto a financiar desde", vin:"5NMJBCDE2RH335568", photo:"assets/carros/hyundai-tucson-2024-335568.jpg" },
     { year:2018, make:"Ford", model:"F-150 Super Crew - Raptor", type:"pickup", miles:"89,575", trans:"Gasolina · Automática", price:"33,360", priceNote:"Monto a financiar desde", vin:"1FTFW1RG9JFA89189", photo:null },
-    { year:2022, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"113,532", trans:"Gasolina · Automática", price:"22,315", priceNote:"Monto a financiar desde", vin:"5TDHZRAH1NS547946", photo:"assets/carros/toyota-highlander-2022-547946.jpg" },
     { year:2021, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"113,207", trans:"Gasolina · Automática", price:"22,775", priceNote:"Monto a financiar desde", vin:"5TFAZ5CN3MX102095", photo:"assets/carros/toyota-tacoma-2021-102095.jpg" },
     { year:2016, make:"Toyota", model:"RAV4 Limited (G Grade)", type:"suv", miles:"105,395", trans:"Gasolina · Automática", price:"12,995", priceNote:"Monto a financiar desde", vin:"2T3YFREV1GW276929", photo:"assets/carros/toyota-rav4-2016-276929.jpg" },
     { year:2022, make:"Honda", model:"Accord Sport", type:"sedan", miles:"90,825", trans:"Gasolina · Automática", price:"22,060", priceNote:"Monto a financiar desde", vin:"1HGCV1F32NA057292", photo:null },
@@ -95,4 +94,5 @@
     { year:2021, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"95087", trans:"Gasolina · Automática", price:"21,800", priceNote:"Monto a financiar desde", vin:"5TDGZRAH4MS526065", photo:null },
     { year:2022, make:"Honda", model:"Pilot Black Edition", type:"suv", miles:"100666", trans:"Gasolina · Automática", price:"22,630", priceNote:"Monto a financiar desde", vin:"5FNYF6H7XNB023588", photo:null },
     { year:2021, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"104793", trans:"Gasolina · Automática", price:"15,420", priceNote:"Monto a financiar desde", vin:"KM8R54HE3MU183842", photo:null },
+    { year:2018, make:"Honda", model:"Accord Touring", type:"sedan", miles:"99,140", trans:"Gasolina · Automática", price:"14,155", priceNote:"Monto a financiar desde", vin:"1HGCV2F94JA050803", photo:null },
   ];
