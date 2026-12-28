@@ -99,7 +99,7 @@
       radial-gradient(60% 70% at 88% 18%,rgba(247,185,85,.35) 0%,rgba(247,185,85,0) 60%),
       radial-gradient(50% 60% at 70% 95%,rgba(43,179,168,.18) 0%,rgba(43,179,168,0) 60%),
       var(--sand);}
-  .hero-inner{max-width:1240px;margin:0 auto;padding:44px 20px 56px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
+  .hero-inner{max-width:1240px;margin:0 auto;padding:36px 20px 60px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
   .hero-copy .kicker{margin-bottom:18px;}
   .hero-title{font-family:var(--display);font-weight:600;color:var(--ink);font-size:clamp(44px,5.8vw,78px);line-height:1;letter-spacing:-.025em;min-height:2.05em;}
   .hero-title em{font-style:italic;color:var(--orange);}
@@ -112,7 +112,7 @@
   .hero-dots button{width:44px;height:5px;border-radius:5px;border:0;background:rgba(22,50,58,.14);cursor:pointer;position:relative;overflow:hidden;padding:0;}
   .hero-dots button.on::after{content:"";position:absolute;inset:0;background:var(--orange-2);transform-origin:left;animation:fill var(--dur,5.3s) linear forwards;}
   @keyframes fill{from{transform:scaleX(0);}to{transform:scaleX(1);}}
-  .hero-media{position:relative;justify-self:center;width:min(100%,340px);}
+  .hero-media{position:relative;justify-self:center;width:min(100%,300px);margin-right:40px;}
   .hero-media::before{content:"";position:absolute;width:118%;aspect-ratio:1;left:50%;top:44%;transform:translate(-50%,-50%);border-radius:50%;background:var(--sunset);opacity:.9;}
   .hero-frame{position:relative;aspect-ratio:9/16;border-radius:30px;overflow:hidden;background:#d9cbb6;box-shadow:var(--shadow-lg);border:6px solid #fff;}
   .hero-frame video{width:100%;height:100%;object-fit:cover;display:block;}
@@ -217,7 +217,7 @@
   .why-quote{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(28px,3.6vw,42px);line-height:1.2;color:var(--sea);margin-top:24px;padding-left:20px;border-left:4px solid var(--orange-2);}
 
   /* ---------- OTROS ESTADOS ---------- */
-  .oos{background:radial-gradient(70% 90% at 100% 0%,rgba(247,185,85,.28) 0%,rgba(247,185,85,0) 60%),var(--sand-2);position:relative;overflow:hidden;}
+  .oos{background:radial-gradient(70% 90% at 100% 0%,rgba(247,185,85,.28) 0%,rgba(247,185,85,0) 60%),var(--sand-2);position:relative;}
   .route{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:46px 0 40px;}
   .route::before{content:"";position:absolute;top:27px;left:6%;right:6%;border-top:3px dashed var(--sea-soft);}
   .stop{position:relative;}
@@ -276,8 +276,122 @@
   .wa-float{position:fixed;bottom:20px;right:20px;z-index:60;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 24px rgba(22,50,58,.28);}
   .wa-float svg{width:30px;height:30px;}
 
+
+  /* =========================================================
+     CAPA DINÁMICA: movimiento, contraste y olas
+     ========================================================= */
+  @keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
+  @keyframes floaty{0%,100%{transform:translateY(0) rotate(var(--r,0deg));}50%{transform:translateY(-12px) rotate(var(--r,0deg));}}
+  @keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg);}}
+  @keyframes sway{0%,100%{transform:rotate(-4deg);}50%{transform:rotate(5deg);}}
+  @keyframes shift{0%{background-position:0% 50%;}50%{background-position:100% 50%;}100%{background-position:0% 50%;}}
+  @keyframes cardIn{from{opacity:0;transform:translateY(26px) scale(.98);}to{opacity:1;transform:none;}}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55);}70%{box-shadow:0 0 0 16px rgba(37,211,102,0);}100%{box-shadow:0 0 0 0 rgba(37,211,102,0);}}
+
+  /* HERO */
+  .hero{min-height:calc(100svh - 110px);display:flex;align-items:center;}
+  .hero-inner{width:100%;}
+  .hero-copy > *{animation:fadeUp .8s cubic-bezier(.2,.7,.2,1) both;}
+  .hero-copy > *:nth-child(2){animation-delay:.1s;}.hero-copy > *:nth-child(3){animation-delay:.2s;}
+  .hero-copy > *:nth-child(4){animation-delay:.3s;}.hero-copy > *:nth-child(5){animation-delay:.4s;}.hero-copy > *:nth-child(6){animation-delay:.5s;}
+  .hero-title em{background:linear-gradient(transparent 68%,rgba(247,185,85,.55) 68%,rgba(247,185,85,.55) 92%,transparent 92%);padding:0 .08em;}
+  .hero-media{animation:fadeUp 1s .2s cubic-bezier(.2,.7,.2,1) both;}
+  .hero-media::before{width:165%;background:conic-gradient(from 0deg,#F07A3E,#F49A7C,#F7B955,#2BB3A8,#F07A3E);animation:spin 26s linear infinite;opacity:.85;filter:saturate(1.05);}
+  .hero-media::after{content:"";position:absolute;width:100%;aspect-ratio:1;left:50%;top:44%;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(251,246,238,.0) 55%,rgba(251,246,238,.35) 56%,rgba(251,246,238,0) 70%);pointer-events:none;}
+  .hero-frame{z-index:2;}
+  .hero-back{position:absolute;width:56%;aspect-ratio:9/16;border-radius:24px;overflow:hidden;border:5px solid #fff;box-shadow:var(--shadow-lg);z-index:1;animation:floaty 7s ease-in-out infinite;}
+  .hero-back img{width:100%;height:100%;object-fit:cover;}
+  .hero-back.b1{--r:-11deg;left:-40%;top:16%;}
+  .hero-back.b2{--r:10deg;right:-38%;top:28%;animation-delay:-3.5s;}
+  .chip{position:absolute;z-index:3;background:#fff;border-radius:16px;padding:10px 14px;box-shadow:var(--shadow-lg);display:flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--ink);white-space:nowrap;animation:floaty 6s ease-in-out infinite;}
+  .chip b{font-family:var(--display);font-size:24px;}
+  .chip .st{color:#E9A21B;letter-spacing:1px;font-size:12px;}
+  .chip i{font-style:normal;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--foam);color:var(--sea);font-size:15px;}
+  .chip.c1{left:-58px;bottom:70px;}
+  .chip.c2{right:-50px;top:64px;animation-delay:-2s;}
+  .chip.c3{right:-30px;bottom:-14px;animation-delay:-4s;}
+  .palm{position:absolute;pointer-events:none;color:var(--sea);opacity:.10;transform-origin:50% 100%;animation:sway 9s ease-in-out infinite;}
+  .palm.p1{left:-40px;bottom:-30px;width:300px;}
+  .palm.p2{right:-60px;top:-40px;width:260px;animation-delay:-4s;transform-origin:50% 0;}
+  .hero-wave{position:absolute;left:0;right:0;bottom:-1px;height:70px;color:var(--sea);z-index:3;}
+  .hero-wave svg{width:100%;height:100%;display:block;}
+  .hero{padding-bottom:40px;}
+  @media(max-width:900px){
+    .hero{min-height:0;display:block;padding-bottom:0;}
+    .hero-back,.chip,.palm,.hero-media::after{display:none;}
+    .hero-media{animation:none;}
+    .hero-wave{height:36px;}
+    .hero-copy{z-index:4;}
+  }
+
+  /* cinta inclinada */
+  .ticker{transform:none;position:relative;z-index:2;}
+  .ticker-track{padding:15px 0;}
+  .ticker a{font-size:16px;padding:6px 14px 6px 6px;background:rgba(255,255,255,.1);border-radius:999px;}
+  .ticker svg{width:26px;height:26px;padding:4px;background:rgba(255,255,255,.14);border-radius:50%;}
+
+  /* números grandes */
+  .promises{background:var(--ink-2);color:#fff;border:0;position:relative;overflow:hidden;}
+  .promises::before{content:"";position:absolute;inset:-40% -10% auto auto;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(43,179,168,.35),rgba(43,179,168,0) 65%);}
+  .promise{border-left-color:rgba(255,255,255,.12);padding:38px 24px;position:relative;}
+  .promise .num{font-family:var(--display);font-weight:700;font-size:clamp(46px,5vw,68px);line-height:1;color:#fff;letter-spacing:-.02em;}
+  .promise .num span{font-size:inherit;color:inherit;}
+  .promise .num small{font-size:.45em;color:var(--sun);margin-left:4px;}
+  .promise strong{font-family:var(--body);font-weight:600;font-size:15.5px;color:#CFE3E2;margin:10px 0 0;}
+  .promise strong::before{display:none;}
+  @media(max-width:860px){.promise{border-top-color:rgba(255,255,255,.12);padding:26px 18px;}}
+
+  /* olas entre secciones */
+  .section,.fin-band{position:relative;}
+  .wave-top{position:absolute;left:0;right:0;top:-59px;height:60px;pointer-events:none;}
+  .wave-top svg{width:100%;height:100%;display:block;}
+  .incoming .wave-top{color:var(--foam);}
+  .why .wave-top{color:var(--ink-2);}
+  .oos .wave-top{color:var(--sand-2);}
+
+  /* "Por qué" en oscuro: contraste */
+  .why{background:var(--ink-2);border:0;color:#fff;overflow-x:clip;}
+  .why h2,.why h3{color:#fff;}
+  .why .kicker{color:#7FDCD2;}
+  .why-list li{border-color:rgba(255,255,255,.12)!important;}
+  .why-list p{color:#B7CDCF;}
+  .why-list svg{background:rgba(43,179,168,.18);color:#7FDCD2;}
+  .why-list li{transition:transform .25s ease;}
+  .why-list li:hover{transform:translateX(8px);}
+  .why-quote{color:#FFD9A0;border-left-color:var(--orange-2);}
+  .why .palm-big{position:absolute;right:-80px;bottom:0;width:420px;color:#2BB3A8;opacity:.08;transform-origin:50% 100%;animation:sway 10s ease-in-out infinite;pointer-events:none;}
+
+  /* tarjetas: entran en cascada y reaccionan */
+  .car-card{animation:cardIn .55s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i,0) * 60ms);}
+  .car-card:hover{transform:translateY(-6px);}
+  .car-card:hover .ws-tag{transform:scale(1.08) rotate(-2deg);}
+  .ws-tag{transition:transform .25s cubic-bezier(.3,1.6,.5,1);}
+  .car-actions .btn-red::after{display:none;}
+
+  /* botones con flecha */
+  .btn-red::after{content:"→";display:inline-block;transition:transform .2s ease;}
+  .btn-red:hover::after{transform:translateX(5px);}
+  .filter-btn{transition:all .2s ease;}
+  .filter-btn:hover{transform:translateY(-2px);}
+
+  /* banda de financiamiento animada */
+  .fin-band{background:linear-gradient(120deg,#F07A3E,#F49A7C,#F7B955,#F49A7C,#F07A3E);background-size:300% 300%;animation:shift 12s ease infinite;}
+  .fin-band .palm{color:#fff;opacity:.22;right:4%;bottom:-40px;width:240px;}
+  .fin-band .btn-black{position:relative;z-index:2;}
+  .stop .dot{transition:transform .3s cubic-bezier(.3,1.6,.5,1);}
+  .stop:hover .dot{transform:scale(1.15) rotate(-8deg);}
+
+  /* aparecer al bajar */
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease, transform .8s cubic-bezier(.2,.7,.2,1);}
+  .reveal.in{opacity:1;transform:none;}
+  .reveal-d1{transition-delay:.1s;}.reveal-d2{transition-delay:.2s;}.reveal-d3{transition-delay:.3s;}
+
+  .wa-float{animation:pulse 2.4s infinite;}
+  footer{position:relative;}
+
   @media (prefers-reduced-motion: reduce){
     *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+    .reveal{opacity:1;transform:none;}
   }
 </style>
 </head>
@@ -316,6 +430,8 @@
 
 <section class="hero" id="inicio" aria-label="Palm Tree Motors">
   <h1 class="sr-only">Palm Tree Motors — carros usados con título limpio y 3 años de garantía en Hollywood, FL.</h1>
+  <svg class="palm p1" viewBox="0 0 200 220" aria-hidden="true"><g fill="currentColor"><path d="M100 70 C70 40 30 40 2 62 C40 52 70 58 100 76Z"/><path d="M100 70 C80 30 50 12 14 14 C50 24 78 44 100 76Z"/><path d="M100 70 C104 34 92 8 66 -2 C88 22 96 46 98 76Z"/><path d="M100 70 C124 34 160 22 196 30 C160 34 128 50 102 76Z"/><path d="M100 70 C132 50 170 54 198 76 C166 66 134 68 102 78Z"/><path d="M98 74 C96 120 90 170 76 220 L90 220 C102 172 106 122 104 74Z"/></g></svg>
+  <svg class="palm p2" viewBox="0 0 200 220" aria-hidden="true"><g fill="currentColor"><path d="M100 70 C70 40 30 40 2 62 C40 52 70 58 100 76Z"/><path d="M100 70 C80 30 50 12 14 14 C50 24 78 44 100 76Z"/><path d="M100 70 C104 34 92 8 66 -2 C88 22 96 46 98 76Z"/><path d="M100 70 C124 34 160 22 196 30 C160 34 128 50 102 76Z"/><path d="M100 70 C132 50 170 54 198 76 C166 66 134 68 102 78Z"/><path d="M98 74 C96 120 90 170 76 220 L90 220 C102 172 106 122 104 74Z"/></g></svg>
   <div class="hero-inner">
     <div class="hero-copy" id="heroCopy">
       <span class="kicker" data-i18n="hero.eyebrow">Hollywood, Florida · Título limpio garantizado</span>
@@ -332,25 +448,30 @@
       <div class="hero-frame">
         <video id="heroVideo" muted playsinline preload="auto" poster="assets/video/hero-1.jpg" aria-hidden="true"></video>
       </div>
-      <div class="hero-badge"><b id="heroRating">4.8</b><div><div class="st" aria-hidden="true">★★★★★</div><span data-i18n="rev.on">en Google</span></div></div>
+      <div class="hero-back b1" aria-hidden="true"><img src="assets/video/hero-2.jpg" alt=""></div>
+      <div class="hero-back b2" aria-hidden="true"><img src="assets/video/hero-4.jpg" alt=""></div>
+      <div class="chip c1"><b id="heroRating">4.8</b><div><div class="st" aria-hidden="true">★★★★★</div><span data-i18n="rev.on">en Google</span></div></div>
+      <div class="chip c2"><i aria-hidden="true">✓</i><span data-i18n="chip.title">Título limpio</span></div>
+      <div class="chip c3"><i aria-hidden="true">🚚</i><span data-i18n="chip.ship">Enviamos a todo EE.UU.</span></div>
     </div>
   </div>
+  <div class="hero-wave" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0,38 C180,8 360,8 540,30 C720,52 900,58 1080,34 C1260,10 1350,14 1440,26 L1440,60 L0,60 Z"/></svg></div>
 </section>
 
 <div class="ticker" id="ticker" aria-label="Recién llegados"><div class="ticker-track" id="tickerTrack"></div></div>
 
-<section class="promises" aria-label="Lo que incluye cada carro">
+<section class="promises" aria-label="Palm Tree Motors en números">
   <div class="wrap">
-    <div class="promise"><strong data-i18n="trust.title.t">Título limpio</strong><span data-i18n="trust.title.d">Verificado antes de la venta</span></div>
-    <div class="promise"><strong data-i18n="trust.warranty.t">3 años de garantía</strong><span data-i18n="trust.warranty.d">Bumper to bumper, incluida</span></div>
-    <div class="promise"><strong data-i18n="trust.fin.t">Todo tipo de crédito</strong><span data-i18n="trust.fin.d">Con o sin historial</span></div>
-    <div class="promise"><strong data-i18n="trust.loc.t">Todo EE.UU.</strong><span data-i18n="trust.loc.d">Te lo enviamos en grúa</span></div>
+    <div class="promise reveal"><div class="num"><span data-count="cars">0</span></div><strong data-i18n="stat.cars">Carros en el lote hoy</strong></div>
+    <div class="promise reveal reveal-d1"><div class="num"><span data-count="rating">0</span><small>★</small></div><strong data-i18n="stat.google">Calificación en Google</strong></div>
+    <div class="promise reveal reveal-d2"><div class="num"><span data-count="3">0</span></div><strong data-i18n="stat.warranty">Años de garantía bumper to bumper</strong></div>
+    <div class="promise reveal reveal-d3"><div class="num"><span data-count="7">0</span></div><strong data-i18n="stat.days">Días a la semana abiertos, de 10 a 7</strong></div>
   </div>
 </section>
 
 <section class="section" id="inventario">
   <div class="wrap">
-    <div class="head">
+    <div class="reveal head">
       <div>
         <span class="kicker" data-i18n="nav.inventory">Inventario</span>
         <h2 data-i18n="inv.title">El lote, hoy</h2>
@@ -390,8 +511,9 @@
 </section>
 
 <section class="section incoming" id="proximos" hidden>
+  <div class="wave-top" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0,38 C180,8 360,8 540,30 C720,52 900,58 1080,34 C1260,10 1350,14 1440,26 L1440,60 L0,60 Z"/></svg></div>
   <div class="wrap">
-    <div class="head">
+    <div class="reveal head">
       <div>
         <h2 data-i18n="inc.title">Próximos ingresos</h2>
         <p class="lead" data-i18n="inc.lead">Carros que ya compramos y vienen en camino. Escríbenos y te lo reservamos antes de que llegue.</p>
@@ -403,7 +525,9 @@
 </section>
 
 <section class="section why" id="nosotros">
-  <div class="wrap why-grid">
+  <div class="wave-top" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0,38 C180,8 360,8 540,30 C720,52 900,58 1080,34 C1260,10 1350,14 1440,26 L1440,60 L0,60 Z"/></svg></div>
+  <svg class="palm-big" viewBox="0 0 200 220" aria-hidden="true"><g fill="currentColor"><path d="M100 70 C70 40 30 40 2 62 C40 52 70 58 100 76Z"/><path d="M100 70 C80 30 50 12 14 14 C50 24 78 44 100 76Z"/><path d="M100 70 C104 34 92 8 66 -2 C88 22 96 46 98 76Z"/><path d="M100 70 C124 34 160 22 196 30 C160 34 128 50 102 76Z"/><path d="M100 70 C132 50 170 54 198 76 C166 66 134 68 102 78Z"/><path d="M98 74 C96 120 90 170 76 220 L90 220 C102 172 106 122 104 74Z"/></g></svg>
+  <div class="reveal wrap why-grid">
     <div>
       <span class="kicker" data-i18n="nav.about">Nosotros</span>
       <h2 data-i18n="why.title">Por qué comprar en Palm Tree</h2>
@@ -431,10 +555,11 @@
 </section>
 
 <section class="section oos" id="otros-estados">
+  <div class="wave-top" aria-hidden="true"><svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path fill="currentColor" d="M0,38 C180,8 360,8 540,30 C720,52 900,58 1080,34 C1260,10 1350,14 1440,26 L1440,60 L0,60 Z"/></svg></div>
   <div class="wrap">
-    <h2 data-i18n="oos.title">Compra desde cualquier estado</h2>
+    <h2 class="reveal" data-i18n="oos.title">Compra desde cualquier estado</h2>
     <p class="lead" style="margin-top:14px;" data-i18n="oos.lead">Vendemos a clientes de todo Estados Unidos. Elige tu carro aquí y nosotros nos encargamos del resto.</p>
-    <div class="route">
+    <div class="reveal route">
       <div class="stop"><div class="dot">1</div><h3 data-i18n="oos.1t">Elige tu carro</h3><p data-i18n="oos.1d">Mira el inventario y escríbenos por WhatsApp. Te mandamos más fotos, videos y todos los detalles del carro que te gusta.</p></div>
       <div class="stop"><div class="dot">2</div><h3 data-i18n="oos.2t">Aprobación a distancia</h3><p data-i18n="oos.2d">Hacemos el financiamiento contigo por teléfono y WhatsApp. No necesitas venir para que te aprueben.</p></div>
       <div class="stop"><div class="dot">3</div><h3 data-i18n="oos.3t">Elige cómo recibirlo</h3><p data-i18n="oos.3d">Vuela a Miami y te lo llevas manejando, o firma todo online y te lo enviamos en grúa hasta tu casa.</p></div>
@@ -445,8 +570,8 @@
 
 <section class="section" id="resenas">
   <div class="wrap">
-    <h2 data-i18n="rev.title" style="margin-bottom:28px;">Lo que dicen nuestros clientes</h2>
-    <div class="reviews-top">
+    <h2 class="reveal" data-i18n="rev.title" style="margin-bottom:28px;">Lo que dicen nuestros clientes</h2>
+    <div class="reveal reviews-top">
       <div class="rating-big" id="ratingBig"></div>
       <div>
         <div class="stars" aria-hidden="true">★★★★★</div>
@@ -454,7 +579,7 @@
       </div>
       <a class="btn btn-black" id="reviewsLink" target="_blank" rel="noopener" data-i18n="rev.all">Ver todas las reseñas en Google</a>
     </div>
-    <div class="review-grid" id="reviewGrid"></div>
+    <div class="reveal review-grid" id="reviewGrid"></div>
     <div class="deliveries" id="deliveries" style="display:none;">
       <h3 data-i18n="rev.deliveries">Clientes felices</h3>
       <div class="delivery-grid" id="deliveryGrid"></div>
@@ -463,6 +588,7 @@
 </section>
 
 <section class="fin-band" aria-label="Financiamiento">
+  <svg class="palm fb" viewBox="0 0 200 220" aria-hidden="true"><g fill="currentColor"><path d="M100 70 C70 40 30 40 2 62 C40 52 70 58 100 76Z"/><path d="M100 70 C80 30 50 12 14 14 C50 24 78 44 100 76Z"/><path d="M100 70 C104 34 92 8 66 -2 C88 22 96 46 98 76Z"/><path d="M100 70 C124 34 160 22 196 30 C160 34 128 50 102 76Z"/><path d="M100 70 C132 50 170 54 198 76 C166 66 134 68 102 78Z"/><path d="M98 74 C96 120 90 170 76 220 L90 220 C102 172 106 122 104 74Z"/></g></svg>
   <div class="wrap">
     <div>
       <h2 data-i18n="finb.title">Aprobación hoy, con o sin crédito</h2>
@@ -474,7 +600,7 @@
 
 <section class="section" id="financiamiento">
   <div class="wrap">
-    <div class="section-head">
+    <div class="reveal section-head">
       <div>
         <span class="stripe"></span>
         <h2 data-i18n="form.title">Aplica para Financiamiento</h2>
@@ -482,7 +608,7 @@
       </div>
     </div>
 
-    <form id="creditForm" class="credit-form">
+    <form id="creditForm" class="reveal credit-form">
       <div class="form-grid">
         <div class="form-field">
           <label for="cf-name" data-i18n="form.name">Nombre completo *</label>
@@ -547,14 +673,14 @@
 
 <section class="section" id="contacto">
   <div class="wrap">
-    <div class="section-head">
+    <div class="reveal section-head">
       <div>
         <span class="stripe"></span>
         <h2 data-i18n="contact.title">Visítanos o escríbenos</h2>
         <p data-i18n="contact.lead">Estamos en Hollywood, Florida — te esperamos en el lote o te atendemos por WhatsApp.</p>
       </div>
     </div>
-    <div class="contact-grid">
+    <div class="reveal contact-grid">
       <div class="contact-card">
         <div class="contact-row">
           <div class="ic">📍</div>
@@ -727,9 +853,10 @@
       moreBtn.parentElement.style.display = 'none';
       return;
     }
-    list.slice(0, shown).forEach(v => {
+    list.slice(0, shown).forEach((v, idx) => {
       const card = document.createElement('article');
       card.className = "car-card";
+      card.style.setProperty('--i', idx % PAGE);
       const label = `${v.year} ${v.make} ${v.model}`;
       const waText = LANG === 'en' ? `Hi, I'm interested in the ${label} (VIN ${v.vin || ''})` : `Hola, me interesa el ${label} (VIN ${v.vin || ''})`;
       card.innerHTML = `
@@ -779,11 +906,12 @@
     incSec.hidden = false;
     document.getElementById('incCount').textContent = `${incList.length} ${LANG === 'en' ? 'cars on the way' : 'carros en camino'}`;
     const box = document.getElementById('incGrid'); box.innerHTML = '';
-    incList.forEach(v => {
+    incList.forEach((v, idx) => {
       const label = `${v.year} ${v.make} ${v.model}`;
       const waText = LANG === 'en' ? `Hi, I'd like to reserve the ${label} that is on its way (VIN ${v.vin})` : `Hola, quiero reservar el ${label} que viene en camino (VIN ${v.vin})`;
       const card = document.createElement('article');
       card.className = 'car-card';
+      card.style.setProperty('--i', idx);
       card.innerHTML = `
         <div class="car-photo" aria-label="${esc(label)}">
           ${v.photo ? `<img src="${v.photo}" alt="${esc(label)}" loading="lazy">` : icons[v.type] + `<span class="car-tag">${t('card.soon','Foto próximamente')}</span>`}
@@ -876,6 +1004,26 @@
     track('Lead', { content_name: val('cf-car') || 'general' });
     window.open(`https://wa.me/${SITE.phone}?text=${encodeURIComponent(msg)}`, '_blank');
   });
+
+  /* ---------- Animaciones al bajar + números que suben ---------- */
+  (function(){
+    const targets = { cars: vehicles.length, rating: parseFloat(SITE.googleRating) || 4.8 };
+    const countUp = el => {
+      const k = el.dataset.count, end = targets[k] !== undefined ? targets[k] : parseFloat(k), dec = String(end).includes('.') ? 1 : 0;
+      if (reduceMotion) { el.textContent = end.toFixed(dec); return; }
+      const t0 = performance.now(), dur = 1400;
+      const step = now => { const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3); el.textContent = (end * e).toFixed(dec); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+    if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(e => e.classList.add('in')); document.querySelectorAll('[data-count]').forEach(countUp); return; }
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (!en.isIntersecting) return;
+      en.target.classList.add('in');
+      en.target.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(en.target);
+    }), { threshold: .15, rootMargin: '0px 0px -40px 0px' });
+    document.querySelectorAll('.reveal').forEach(e => io.observe(e));
+  })();
 </script>
 </body>
 </html>

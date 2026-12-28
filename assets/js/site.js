@@ -46,6 +46,7 @@ const I18N = {
     "trust.warranty.t":"3-year warranty","trust.warranty.d":"Bumper to bumper, included",
     "trust.fin.t":"All credit types","trust.fin.d":"With or without credit history",
     "trust.loc.t":"All of the U.S.","trust.loc.d":"We ship it by car carrier",
+    "stat.cars":"Cars on the lot today","stat.google":"Rating on Google","stat.warranty":"Years of warranty","stat.days":"Days a week open, 10am to 7pm","chip.title":"Clean title","chip.ship":"We ship nationwide",
     "inv.title":"The lot, today","inv.lead":"Pickups, SUVs, sedans and minivans. Search by the monthly payment you can afford.","inv.more":"See more cars","why.quote":"No fine print. No runaround.","card.applyShort":"Apply",
     "f.all":"All","f.pickup":"Pickups","f.suv":"SUVs","f.sedan":"Sedans","f.minivan":"Minivans","f.hatchback":"Hatchbacks","f.coupe":"Coupes","f.convertible":"Convertibles",
     "f.brand":"All makes","f.model":"Search model...","f.min":"Min price","f.max":"Max price","f.monthly":"Monthly up to $","f.sort":"Sort by","f.priceAsc":"Price: low to high","f.priceDesc":"Price: high to low","f.reset":"Clear filters",
