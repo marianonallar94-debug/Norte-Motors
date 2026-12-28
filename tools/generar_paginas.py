@@ -36,7 +36,7 @@ def load_vehicles():
 def page(v):
     label = f'{v["year"]} {v["make"]} {v["model"]}'
     price = v.get("price", "")
-    img = BASE + (v["photo"] or "assets/og-palmtree-2.jpg")
+    img = BASE + (v["photo"] or "assets/og-palmtree-3.jpg")
     title = f"{label} | Palm Tree Motors"
     desc = (f'{TYPES_ES.get(v["type"], "")} · {v["miles"]} millas · Monto a financiar desde ${price} (sujeto a aprobación). '
             f'Título limpio y 3 años de garantía. Financiamiento para todo tipo de crédito.')
