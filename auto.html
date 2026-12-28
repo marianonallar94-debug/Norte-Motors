@@ -9,9 +9,9 @@
 <meta property="og:site_name" content="Palm Tree Motors">
 <meta property="og:title" content="Palm Tree Motors | Carros usados en Hollywood, FL">
 <meta property="og:image" content="https://palmtreemotors.net/assets/og-palmtree-3.jpg">
-<meta name="theme-color" content="#FBF6EE">
+<meta name="theme-color" content="#0B1F3A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500..700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
 <style>
   :root{
     --red:#E2401F;
@@ -202,41 +202,43 @@
   .brand-mini{white-space:nowrap;}
   @media(max-width:480px){.brand-mini{display:none;}}
 
-  /* ---------- Estilo "Miami tropical" (igual que la portada) ---------- */
-  :root{--red:#D6531D;--red-dark:#BF4614;--black:#0F262C;--off:#FBF6EE;--gray:#5B6F73;--gray-line:#E8DCCB;
-        --ink:#16323A;--sea:#0C7C7A;--foam:#E3F3F0;--sand-2:#F4EADB;
-        --sunset:linear-gradient(120deg,#F07A3E 0%,#F49A7C 55%,#F7B955 100%);}
-  html{background:var(--off);}
-  body{background:var(--off);color:var(--ink);}
-  h1,h2,h3,.brand-mini,.price-amount,.calc-result .big{font-family:'Fraunces',Georgia,serif;font-stretch:normal;font-weight:600;letter-spacing:-.015em;text-transform:none;line-height:1.05;}
+  /* ---------- Estilo "Impacto" (igual que la portada) ---------- */
+  :root{--red:#D9440A;--red-dark:#C23A06;--black:#0B1F3A;--off:#F3F3EF;--gray:#55606E;--gray-line:#E1E1DA;
+        --ink:#0B1F3A;--navy:#0B1F3A;--navy-2:#122C52;--yellow:#FFC629;--orange-hot:#FF5A1F;--teal:#00B3A6;}
+  html{background:var(--navy);overflow-x:clip;}
+  body{background:var(--off);color:var(--ink);font-family:'Archivo',system-ui,sans-serif;}
+  h1,h2,h3,.brand-mini,.price-amount,.calc-result .big{font-family:'Archivo','Arial Narrow',sans-serif;font-stretch:75%;font-weight:900;text-transform:uppercase;letter-spacing:-.005em;line-height:.92;}
   h1,h2,h3{color:var(--ink);}
-  .brand-mini{color:var(--ink);font-weight:700;}
-  .brand-mini span{color:var(--red);}
-  header{background:rgba(251,246,238,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--gray-line);}
-  .back-link{color:var(--ink);}
-  .back-link:hover{color:var(--sea);}
-  .lang-toggle{border-color:var(--gray-line);color:var(--ink);}
-  .btn-red{background:var(--red);color:#fff;box-shadow:0 6px 18px rgba(214,83,29,.28);}
+  .car-title{font-size:clamp(40px,5.6vw,68px);}
+  .brand-mini{color:#fff;font-size:24px;}
+  .brand-mini span{color:var(--orange-hot);}
+  header{background:var(--navy);border-bottom:none;box-shadow:0 2px 0 var(--orange-hot);}
+  .back-link{color:#fff;font-family:'Archivo',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:14px;}
+  .back-link:hover{color:var(--yellow);}
+  .lang-toggle{border:2px solid rgba(255,255,255,.3);color:#fff;font-family:'Archivo',sans-serif;font-weight:800;}
+  .btn{font-family:'Archivo',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.03em;border-radius:10px;}
+  .btn-red{background:var(--red);color:#fff;box-shadow:0 8px 0 -2px #8F2A03,0 12px 24px rgba(217,68,10,.3);}
   .btn-red:hover{background:var(--red-dark);}
-  .btn-black{background:var(--ink);color:#fff;}
-  .btn-black:hover{background:var(--sea);}
-  .car-photo-big{background:linear-gradient(160deg,var(--foam) 0%,#F6E6D2 100%);border:1px solid var(--gray-line);}
-  .car-photo-big svg{opacity:.55;}
-  .spec-grid,.price-box,.calc,.credit-form{background:#fff;border-color:var(--gray-line);color:var(--ink);box-shadow:0 1px 2px rgba(22,50,58,.06),0 8px 24px rgba(22,50,58,.08);}
-  .price-amount{color:var(--ink);font-weight:700;}
-  .calc-result .big{color:var(--red);font-weight:700;}
-  .calc input,.calc select,.form-field input,.form-field select,.form-field textarea{background:var(--off);color:var(--ink);border-color:var(--gray-line);}
-  .calc input:focus,.calc select:focus,.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--sea);background:#fff;}
-  .form-field label,.calc label,.spec-item strong{color:var(--gray);}
-  .form-disclaimer{background:var(--foam);}
-  .oos-note a{color:var(--sea);}
-  .car-tag{background:rgba(255,255,255,.92);color:var(--ink);}
-  .ws-photo{transform:none;top:14px;right:14px;font-family:'Figtree',sans-serif;font-weight:800;font-size:clamp(20px,2.6vw,28px);color:var(--red);background:#fff;padding:10px 14px;border-radius:16px;box-shadow:0 4px 14px rgba(22,50,58,.18);text-shadow:none;}
-  .ws-photo small{font-size:12px;font-weight:600;color:var(--gray);}
-  .btn-ghost-n{background:transparent;border-color:var(--ink);color:var(--ink);}
-  .btn-ghost-n:hover{background:var(--ink);color:#fff;}
-  footer{background:var(--black);color:#B7C8CA;}
-  @media(max-width:900px){.sticky-cta{background:rgba(251,246,238,.97);border-top-color:var(--gray-line);}}
+  .btn-black{background:var(--navy);color:#fff;}
+  .btn-black:hover{background:var(--navy-2);}
+  .car-photo-big{background:linear-gradient(150deg,var(--navy-2),var(--navy));border:0;border-radius:16px;}
+  .car-photo-big svg{opacity:.35;}
+  .spec-grid,.price-box,.calc,.credit-form{background:#fff;border:0;border-radius:16px;color:var(--ink);box-shadow:0 2px 4px rgba(11,31,58,.06),0 12px 30px rgba(11,31,58,.10);}
+  .credit-form{border-top:6px solid var(--red);}
+  .price-amount{color:var(--navy);font-size:48px;}
+  .calc-result .big{color:var(--red);font-size:48px;}
+  .calc input,.calc select,.form-field input,.form-field select,.form-field textarea{background:var(--off);color:var(--ink);border:2px solid var(--gray-line);border-radius:10px;}
+  .calc input:focus,.calc select:focus,.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:var(--navy);background:#fff;}
+  .form-field label,.calc label,.spec-item strong,.price-note{color:var(--gray);font-family:'Archivo',sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:12px;}
+  .form-disclaimer{background:var(--off);border-left:4px solid var(--teal);}
+  .oos-note a{color:var(--red);}
+  .car-tag{background:rgba(11,31,58,.85);color:#fff;border-radius:6px;}
+  .ws-photo{transform:none;top:0;right:0;font-family:'Archivo',sans-serif;font-stretch:75%;font-weight:900;font-size:clamp(30px,3.6vw,44px);color:var(--navy);background:var(--yellow);padding:12px 18px 10px 30px;border-radius:0;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%);text-shadow:none;}
+  .ws-photo small{font-stretch:100%;font-size:11px;font-weight:800;text-transform:uppercase;color:var(--navy);}
+  .btn-ghost-n{background:transparent;border:2px solid var(--navy);color:var(--navy);}
+  .btn-ghost-n:hover{background:var(--navy);color:#fff;}
+  footer{background:var(--navy);color:#9FB0C8;border-top:4px solid var(--orange-hot);}
+  @media(max-width:900px){.sticky-cta{background:var(--navy);border-top:0;}}
 </style>
 </head>
 <body>
@@ -390,10 +392,10 @@
 <script src="assets/js/vehicles.js"></script>
 <script>
   const icons = {
-    pickup: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#16323A"><path d="M4 27c0-1.5 1-3 3-3h2l3-9c1-2.6 3-4 6-4h9v13h4l3-3h9c2 0 4 1.4 5 3.4l2 4.6h1c1.5 0 3 1.5 3 3v1H4z" /><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
-    suv: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#16323A"><path d="M6 26c-2 0-3-1.6-3-3.4 0-1.6 1-2.9 2.6-3.3l3-8.6C9.4 8.4 11.6 7 14 7h30c2.6 0 5 1.6 6 4l3 8c2 .3 3.2 1.7 3.2 3.6 0 2-1.6 3.4-3.6 3.4H6z"/><circle cx="17" cy="30" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="30" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
-    sedan: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#16323A"><path d="M5 27c-2 0-3-1.5-3-3.2 0-1.6 1.1-2.9 2.7-3.2l2.6-6C8.6 11.4 11 9.5 14 9.5h9l5-4h8l4 4h6c3 0 5.6 2 6.6 4.9l2 5.2c1.6.3 2.7 1.6 2.7 3.2 0 1.7-1 3.2-3 3.2H5z"/><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
-    minivan: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#16323A"><path d="M4 27c-2 0-3-1.6-3-3.4 0-1.6 1-2.9 2.6-3.3l1-6.6C5.2 10.4 8 8 11.5 8h32c3.6 0 6.7 2.5 7.4 6l1.3 6.3c1.7.3 2.8 1.7 2.8 3.3 0 1.9-1.4 3.4-3.4 3.4H4z"/><rect x="14" y="12" width="10" height="8" rx="1" fill="var(--charcoal)"/><rect x="27" y="12" width="10" height="8" rx="1" fill="var(--charcoal)"/><rect x="40" y="12" width="9" height="8" rx="1" fill="var(--charcoal)"/><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`
+    pickup: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#fff"><path d="M4 27c0-1.5 1-3 3-3h2l3-9c1-2.6 3-4 6-4h9v13h4l3-3h9c2 0 4 1.4 5 3.4l2 4.6h1c1.5 0 3 1.5 3 3v1H4z" /><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
+    suv: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#fff"><path d="M6 26c-2 0-3-1.6-3-3.4 0-1.6 1-2.9 2.6-3.3l3-8.6C9.4 8.4 11.6 7 14 7h30c2.6 0 5 1.6 6 4l3 8c2 .3 3.2 1.7 3.2 3.6 0 2-1.6 3.4-3.6 3.4H6z"/><circle cx="17" cy="30" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="30" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
+    sedan: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#fff"><path d="M5 27c-2 0-3-1.5-3-3.2 0-1.6 1.1-2.9 2.7-3.2l2.6-6C8.6 11.4 11 9.5 14 9.5h9l5-4h8l4 4h6c3 0 5.6 2 6.6 4.9l2 5.2c1.6.3 2.7 1.6 2.7 3.2 0 1.7-1 3.2-3 3.2H5z"/><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`,
+    minivan: `<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg" fill="#fff"><path d="M4 27c-2 0-3-1.6-3-3.4 0-1.6 1-2.9 2.6-3.3l1-6.6C5.2 10.4 8 8 11.5 8h32c3.6 0 6.7 2.5 7.4 6l1.3 6.3c1.7.3 2.8 1.7 2.8 3.3 0 1.9-1.4 3.4-3.4 3.4H4z"/><rect x="14" y="12" width="10" height="8" rx="1" fill="var(--charcoal)"/><rect x="27" y="12" width="10" height="8" rx="1" fill="var(--charcoal)"/><rect x="40" y="12" width="9" height="8" rx="1" fill="var(--charcoal)"/><circle cx="16" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/><circle cx="46" cy="31" r="5" fill="var(--charcoal)" stroke="#fff" stroke-width="2"/></svg>`
   };
   icons.hatchback = icons.sedan;
   icons.coupe = icons.sedan;
