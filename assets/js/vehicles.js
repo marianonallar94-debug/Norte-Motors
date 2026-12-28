@@ -88,11 +88,11 @@
     { year:2020, make:"Toyota", model:"Tacoma SR5", type:"pickup", miles:"113,603", trans:"Gasolina · Automática", price:"21,955", priceNote:"Monto a financiar desde", vin:"5TFAZ5CN9LX091229", photo:"assets/carros/toyota-tacoma-2020-091229.jpg" },
     { year:2023, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"108981", trans:"Gasolina · Automática", price:"18,165", priceNote:"Monto a financiar desde", vin:"2T3W1RFV1PW281326", photo:null },
     { year:2024, make:"Toyota", model:"Tundra SR5", type:"pickup", miles:"78428", trans:"Gasolina · Automática", price:"30,000", priceNote:"Monto a financiar desde", vin:"5TFLA5DB1RX137293", photo:null },
-    { year:2024, make:"Toyota", model:"Corolla", type:"sedan", miles:"40978", trans:"Gasolina · Automática", price:"16,090", priceNote:"Monto a financiar desde", vin:"5YFB4MDE1RP206067", photo:null },
     { year:2022, make:"Audi", model:"SQ5 Quattro Premium Plus", type:"suv", miles:"106522", trans:"Gasolina · Automática", price:"19,755", priceNote:"Monto a financiar desde", vin:"WA1B4AFY8N2116956", photo:null },
     { year:2021, make:"Toyota", model:"C-HR LE", type:"suv", miles:"108425", trans:"Gasolina · Automática", price:"15,000", priceNote:"Monto a financiar desde", vin:"NMTKHMBX0MR123950", photo:null },
-    { year:2021, make:"Toyota", model:"Highlander XLE", type:"suv", miles:"95087", trans:"Gasolina · Automática", price:"21,800", priceNote:"Monto a financiar desde", vin:"5TDGZRAH4MS526065", photo:null },
     { year:2022, make:"Honda", model:"Pilot Black Edition", type:"suv", miles:"100666", trans:"Gasolina · Automática", price:"22,630", priceNote:"Monto a financiar desde", vin:"5FNYF6H7XNB023588", photo:null },
     { year:2021, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"104793", trans:"Gasolina · Automática", price:"15,420", priceNote:"Monto a financiar desde", vin:"KM8R54HE3MU183842", photo:null },
     { year:2018, make:"Honda", model:"Accord Touring", type:"sedan", miles:"99,140", trans:"Gasolina · Automática", price:"14,155", priceNote:"Monto a financiar desde", vin:"1HGCV2F94JA050803", photo:null },
+    { year:2024, make:"Honda", model:"CR-V Sport", type:"suv", miles:"57,683", trans:"Gasolina · Automática", price:"27,000", priceNote:"Monto a financiar desde", vin:"5J6RS5H57RL005717", photo:null },
+    { year:2020, make:"Chevrolet", model:"Tahoe Premier", type:"suv", miles:"106,805", trans:"Gasolina · Automática", price:"20,000", priceNote:"Monto a financiar desde", vin:"1GNSKCKC4LR140524", photo:null },
   ];
