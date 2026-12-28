@@ -94,5 +94,5 @@
     { year:2021, make:"Hyundai", model:"Palisade Limited", type:"suv", miles:"104793", trans:"Gasolina · Automática", price:"15,420", priceNote:"Monto a financiar desde", vin:"KM8R54HE3MU183842", photo:null },
     { year:2018, make:"Honda", model:"Accord Touring", type:"sedan", miles:"99,140", trans:"Gasolina · Automática", price:"14,155", priceNote:"Monto a financiar desde", vin:"1HGCV2F94JA050803", photo:null },
     { year:2024, make:"Honda", model:"CR-V Sport", type:"suv", miles:"57,683", trans:"Gasolina · Automática", price:"27,000", priceNote:"Monto a financiar desde", vin:"5J6RS5H57RL005717", photo:null },
-    { year:2020, make:"Chevrolet", model:"Tahoe Premier", type:"suv", miles:"106,805", trans:"Gasolina · Automática", price:"20,000", priceNote:"Monto a financiar desde", vin:"1GNSKCKC4LR140524", photo:null },
+    { year:2018, make:"Toyota", model:"Tacoma", type:"pickup", miles:"94,133", trans:"Gasolina · Automática", price:"21,075", priceNote:"Monto a financiar desde", vin:"3TMAZ5CNXJM060719", photo:null },
   ];
