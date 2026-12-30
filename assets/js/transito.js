@@ -8,5 +8,4 @@
     { year:2023, make:"GMC", model:"Acadia SLT", type:"suv", miles:"91384", trans:"Gasolina · Automática", price:"15,275", priceNote:"Monto a financiar desde", eta:"2027-01-04", vin:"1GKKNML43PZ153787", photo:null },
     { year:2022, make:"Toyota", model:"Corolla Cross XLE", type:"suv", miles:"74460", trans:"Gasolina · Automática", price:"21,165", priceNote:"Monto a financiar desde", eta:"2026-12-28", vin:"7MUDAABG5NV006644", photo:null },
     { year:2021, make:"Honda", model:"Pilot EXL", type:"suv", miles:"103945", trans:"Gasolina · Automática", price:"18,440", priceNote:"Monto a financiar desde", eta:"2026-12-18", vin:"5FNYF5H56MB029623", photo:null },
-    { year:2024, make:"Toyota", model:"Highlander XSE", type:"suv", miles:"95365", trans:"Gasolina · Automática", price:"27,835", priceNote:"Monto a financiar desde", eta:"2026-12-21", vin:"5TDKDRBH9RS553065", photo:null },
   ];

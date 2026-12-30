@@ -39,7 +39,6 @@
     { year:2021, make:"Toyota", model:"Highlander Limited", type:"suv", miles:"99,367", trans:"Gasolina · Automática", price:"26,175", priceNote:"Monto a financiar desde", vin:"5TDDZRBH6MS112996", photo:"assets/carros/toyota-highlander-2021-112996.jpg" },
     { year:2024, make:"Honda", model:"Accord Sport-L Hybrid", type:"sedan", miles:"61,904", trans:"Gasolina · Automática", price:"24,870", priceNote:"Monto a financiar desde", vin:"1HGCY2F77RA036234", photo:null },
     { year:2020, make:"Honda", model:"Odyssey Elite", type:"minivan", miles:"113,259", trans:"Gasolina · Automática", price:"18,500", priceNote:"Monto a financiar desde", vin:"5FNRL6H91LB031011", photo:null },
-    { year:2018, make:"Honda", model:"Odyssey EX-L", type:"minivan", miles:"135,105", trans:"Gasolina · Automática", price:"13,500", priceNote:"Monto a financiar desde", vin:"5FNRL6H72JB092542", photo:null },
     { year:2019, make:"GMC", model:"Sierra 1500", type:"pickup", miles:"135,879", trans:"Gasolina · Automática", price:"15,000", priceNote:"Monto a financiar desde", vin:"1GTU9AEF6KZ289619", photo:null },
     { year:2018, make:"GMC", model:"Yukon SLT", type:"suv", miles:"125,331", trans:"Gasolina · Automática", price:"16,000", priceNote:"Monto a financiar desde", vin:"1GKS2BKCXJR148261", photo:null },
     { year:2022, make:"Chevrolet", model:"Silverado CUSTOM", type:"pickup", miles:"62,489", trans:"Gasolina · Automática", price:"28,345", priceNote:"Monto a financiar desde", vin:"1GCPDBEK3NZ537005", photo:null },
@@ -57,7 +56,6 @@
     { year:2018, make:"Toyota", model:"Camry XSE", type:"sedan", miles:"10,196", trans:"Gasolina · Automática", price:"19,000", priceNote:"Monto a financiar desde", vin:"4T1B61HK1JU054478", photo:null },
     { year:2018, make:"Toyota", model:"Tacoma Limited", type:"pickup", miles:"117,911", trans:"Gasolina · Automática", price:"22,510", priceNote:"Monto a financiar desde", vin:"5TFEZ5CN3JX055020", photo:"assets/carros/toyota-tacoma-2018-055020.jpg" },
     { year:2023, make:"Ford", model:"F-150 Supercrew", type:"pickup", miles:"111,105", trans:"Gasolina · Automática", price:"30,525", priceNote:"Monto a financiar desde", vin:"1FTFW1E81PKE04372", photo:"assets/carros/ford-f-150-2023-e04372.jpg" },
-    { year:2020, make:"Hyundai", model:"Tucson Value", type:"suv", miles:"95,904", trans:"Gasolina · Automática", price:"11,000", priceNote:"Monto a financiar desde", vin:"KM8J33AL1LU263371", photo:null },
     { year:2023, make:"Toyota", model:"Camry LE", type:"sedan", miles:"91,096", trans:"Gasolina · Automática", price:"18,710", priceNote:"Monto a financiar desde", vin:"4T1C11AK1PU088104", photo:"assets/carros/toyota-camry-2023-088104.jpg" },
     { year:2021, make:"Toyota", model:"Camry XLE", type:"sedan", miles:"109,830", trans:"Gasolina · Automática", price:"18,190", priceNote:"Monto a financiar desde", vin:"4T1F11AK6MU608421", photo:"assets/carros/toyota-camry-2021-608421.jpg" },
     { year:2017, make:"Hyundai", model:"Tucson SE (Popular Equipment Pkg.)", type:"suv", miles:"105,324", trans:"Gasolina · Automática", price:"9,865", priceNote:"Monto a financiar desde", vin:"KM8J33A27HU533539", photo:"assets/carros/hyundai-tucson-2017-533539.jpg" },
@@ -101,4 +99,7 @@
     { year:2022, make:"Chevrolet", model:"Tahoe LT", type:"suv", miles:"104151", trans:"Gasolina · Automática", price:"30,330", priceNote:"Monto a financiar desde", vin:"1GNSKNKD3NR216144", photo:null },
     { year:2020, make:"Chevrolet", model:"Suburban Premier", type:"suv", miles:"98041", trans:"Gasolina · Automática", price:"28,585", priceNote:"Monto a financiar desde", vin:"1GNSKJKJ0LR122265", photo:null },
     { year:2025, make:"Toyota", model:"Corolla Cross LE", type:"suv", miles:"109352", trans:"Gasolina · Automática", price:"21,980", priceNote:"Monto a financiar desde", vin:"7MUFBABG8SV069772", photo:null },
+    { year:2024, make:"Toyota", model:"Highlander XSE", type:"suv", miles:"95365", trans:"Gasolina · Automática", price:"27,835", priceNote:"Monto a financiar desde", vin:"5TDKDRBH9RS553065", photo:null },
+    { year:2023, make:"Honda", model:"Accord EX-L", type:"sedan", miles:"128646", trans:"Gasolina · Automática", price:"17,385", priceNote:"Monto a financiar desde", vin:"1HGCY2F69PA013686", photo:null },
+    { year:2022, make:"Hyundai", model:"Tucson SEL Premium Pkg", type:"suv", miles:"93036", trans:"Gasolina · Automática", price:"13,695", priceNote:"Monto a financiar desde", vin:"5NMJC3AE0NH127457", photo:null },
   ];
