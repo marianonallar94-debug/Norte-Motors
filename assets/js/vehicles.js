@@ -98,4 +98,7 @@
     { year:2022, make:"Toyota", model:"Highlander LE", type:"suv", miles:"133,703", trans:"Gasolina · Automática", price:"19,000", priceNote:"Monto a financiar desde", vin:"5TDZZRAH3NS096345", photo:null },
     { year:2021, make:"Ford", model:"F-250 XL", type:"pickup", miles:"122,665", trans:"Gasolina · Automática", price:"24,181", priceNote:"Monto a financiar desde", vin:"1FT7W2AN2MEC54059", photo:null },
     { year:2024, make:"Toyota", model:"RAV4 XLE", type:"suv", miles:"127,539", trans:"Gasolina · Automática", price:"22,940", priceNote:"Monto a financiar desde", vin:"2T3P1RFV7RC419153", photo:null },
+    { year:2022, make:"Chevrolet", model:"Tahoe LT", type:"suv", miles:"104151", trans:"Gasolina · Automática", price:"30,330", priceNote:"Monto a financiar desde", vin:"1GNSKNKD3NR216144", photo:null },
+    { year:2020, make:"Chevrolet", model:"Suburban Premier", type:"suv", miles:"98041", trans:"Gasolina · Automática", price:"28,585", priceNote:"Monto a financiar desde", vin:"1GNSKJKJ0LR122265", photo:null },
+    { year:2025, make:"Toyota", model:"Corolla Cross LE", type:"suv", miles:"109352", trans:"Gasolina · Automática", price:"21,980", priceNote:"Monto a financiar desde", vin:"7MUFBABG8SV069772", photo:null },
   ];
